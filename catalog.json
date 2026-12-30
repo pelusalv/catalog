@@ -1,0 +1,50 @@
+{
+  "name": "Catalogo de pelusalv",
+  "packages": [
+    {
+      "titleId": "PPSA99922",
+      "title": "Snes9x PS5 (Super Nintendo)",
+      "version": "v2.12",
+      "description": "Emulador de Super Nintendo. Las ROMs van en /data/snes9x/roms/.",
+      "posterUrl": "https://raw.githubusercontent.com/MisterTemaki/snes9xPS5/main/ps5/app/sce_sys/icon0.png",
+      "downloadSource": "https://github.com/MisterTemaki/snes9xPS5",
+      "sizeBytes": 26644290,
+      "downloadLinks": [
+        {
+          "name": "GitHub Releases",
+          "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12-PPSA99922.zip"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99248",
+      "title": "PSSwanStation (PlayStation 1)",
+      "version": "build33",
+      "description": "Emulador de PlayStation 1. Los juegos van en la carpeta games/ de la app.",
+      "posterUrl": "https://raw.githubusercontent.com/Press5elect/PSSwanStation/ps5-port/ps5/sce_sys/icon0.png",
+      "downloadSource": "https://github.com/Press5elect/PSSwanStation",
+      "sizeBytes": 38714304,
+      "downloadLinks": [
+        {
+          "name": "GitHub Releases",
+          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA68091",
+      "title": "Ruffle Flash PS5",
+      "version": "v1.3.0",
+      "description": "Reproductor de juegos Flash (.swf). Los juegos van en /data/ruffle/games/.",
+      "posterUrl": "https://raw.githubusercontent.com/ZiZc3/Ruffle-Flash-PS5/main/ps5/sce_sys/icon0.png",
+      "downloadSource": "https://github.com/ZiZc3/Ruffle-Flash-PS5",
+      "sizeBytes": 13652893,
+      "downloadLinks": [
+        {
+          "name": "GitHub Releases",
+          "url": "https://github.com/ZiZc3/Ruffle-Flash-PS5/releases/download/v1.3.0/PPSA68091.zip"
+        }
+      ]
+    }
+  ]
+}
