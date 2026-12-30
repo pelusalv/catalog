@@ -18,7 +18,7 @@
     },
     {
       "titleId": "PPSA99248",
-      "title": "PSSwanStation (PlayStation 1)",
+      "title": "GTA VI",
       "version": "build33",
       "description": "Emulador de PlayStation 1. Los juegos van en la carpeta games/ de la app.",
       "posterUrl": "https://raw.githubusercontent.com/Press5elect/PSSwanStation/ps5-port/ps5/sce_sys/icon0.png",
@@ -27,13 +27,13 @@
       "downloadLinks": [
         {
           "name": "GitHub Releases",
-          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip"
+          "url": "https://vik1ngf1le.online/f/ukskoQ2XGF"
         }
       ]
     },
     {
       "titleId": "PPSA68091",
-      "title": "Ruffle Flash PS5",
+      "title": "GTA VI opcion 2",
       "version": "v1.3.0",
       "description": "Reproductor de juegos Flash (.swf). Los juegos van en /data/ruffle/games/.",
       "posterUrl": "https://raw.githubusercontent.com/ZiZc3/Ruffle-Flash-PS5/main/ps5/sce_sys/icon0.png",
@@ -42,7 +42,7 @@
       "downloadLinks": [
         {
           "name": "GitHub Releases",
-          "url": "https://github.com/ZiZc3/Ruffle-Flash-PS5/releases/download/v1.3.0/PPSA68091.zip"
+          "url": "https://vik1ngf1le.online/f/TGXCJrpQAL"
         }
       ]
     }
